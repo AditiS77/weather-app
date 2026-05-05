@@ -1,0 +1,167 @@
+/* RESET */
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Rubik", sans-serif;
+}
+
+:root {
+  --primary: #332464;
+  --bg: #b4d6f3;
+  --card: #e0eefa;
+  --white: #ffffff;
+}
+
+body {
+  background: var(--bg);
+}
+
+/* SCREEN */
+#screen {
+  background: var(--card);
+  min-height: 100vh;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+  background: var(--primary);
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  color: white;
+  font-size: 18px;
+}
+
+.active {
+  background: white;
+  color: var(--primary);
+  padding: 8px 15px;
+  border-radius: 30px;
+}
+
+/* CITY */
+.city-name {
+  text-align: center;
+  margin-top: 30px;
+  color: var(--primary);
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  align-items: center;
+}
+
+/* ICON */
+.weather-icon-css {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.weather-icon-css img {
+  width: 180px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* FLOAT */
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* DESCRIPTION */
+.weather-description {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.show-metric {
+  font-size: 50px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.weather-main {
+  margin-top: 10px;
+  text-transform: capitalize;
+}
+
+.h-f {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* FORECAST */
+.forcasts-box {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+/* TODAY */
+.today-forecast {
+  text-align: center;
+}
+
+.weather-icon-today img {
+  width: 70px;
+}
+
+.temp-today {
+  margin-top: 5px;
+}
+
+/* FUTURE */
+.future-forecast {
+  width: 100%;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#future-forecast-box {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+}
+
+/* CARD */
+.weather-forecast-box {
+  min-width: 90px;
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.weather-forecast-box:hover {
+  transform: translateY(-5px);
+}
+
+.weather-icon-forecast img {
+  width: 40px;
+}
+
+/* DESKTOP */
+@media (min-width: 500px) {
+  #screen {
+    max-width: 450px;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+  }
+}

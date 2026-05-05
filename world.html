@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>World Weather</title>
+
+  <link rel="icon" href="img/icon.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/world.css" />
+</head>
+
+<body>
+  <div id="screen">
+
+    <!-- Top Section -->
+    <div class="section">
+      <div class="date"></div>
+      <div class="button">
+        <i class="fa-solid fa-circle-plus btn-icon"></i>
+      </div>
+    </div>
+
+    <!-- Add City -->
+    <div class="section-box">
+      <div class="add-section">
+
+        <div class="add-section-title">
+          <h2>Add a new place</h2>
+        </div>
+
+        <div class="search">
+          <div class="search-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <input class="searchinput" type="text" placeholder="Enter city..." />
+        </div>
+
+        <div class="messages">
+          <div class="normal-message">Search your city to add</div>
+          <div class="error-message" style="display:none;">City not found</div>
+          <div class="added-message" style="display:none;">Added ✔</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- City Cards -->
+    <div class="city-box"></div>
+
+    <!-- Nav -->
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fa-solid fa-location-arrow"></i></a></li>
+        <li><a href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+        <li><a class="active" href="world.html"><i class="fa-solid fa-earth-americas"></i></a></li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <script src="js/world.js"></script>
+</body>
+</html>
