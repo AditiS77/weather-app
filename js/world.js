@@ -1,8 +1,8 @@
-/* ================== API KEY ================== */
-const apiKey = "93992a5ae96d2aa7c568b8878a74ed17"; 
+// API KEY
+const apiKey = "your_api_key"; 
 
 
-/**************** ICON HANDLER ****************/
+/* ICON HANDLER*/
 function getWeatherIcon(condition) {
   const c = condition.toLowerCase();
 
@@ -18,7 +18,7 @@ function getWeatherIcon(condition) {
 }
 
 
-/**************** DOM ELEMENTS ****************/
+/* DOM ELEMENTS*/
 const searchInput = document.querySelector(".searchinput");
 const cityBox = document.querySelector(".city-box");
 
@@ -33,7 +33,7 @@ const toggleIcon = document.querySelector(".btn-icon");
 const dateEl = document.querySelector(".date");
 
 
-/**************** DATE ****************/
+// DATE 
 const today = new Date();
 dateEl.innerText = today.toLocaleDateString("en-US", {
   month: "long",
@@ -42,7 +42,7 @@ dateEl.innerText = today.toLocaleDateString("en-US", {
 });
 
 
-/**************** TOGGLE ADD BOX ****************/
+// TOGGLE ADD BOX 
 toggleBtn.addEventListener("click", () => {
   if (addSection.style.top === "100px") {
     addSection.style.top = "-400px";
@@ -54,7 +54,7 @@ toggleBtn.addEventListener("click", () => {
 });
 
 
-/**************** FETCH WEATHER ****************/
+/* FETCH WEATHER */
 async function fetchCityWeather(cityName) {
   try {
     const res = await fetch(
@@ -73,7 +73,7 @@ async function fetchCityWeather(cityName) {
 }
 
 
-/**************** CREATE CARD ****************/
+/* CREATE CARD Element Block*/
 function createWeatherCard(data) {
   const condition = data.weather[0].main;
 
@@ -117,7 +117,7 @@ async function addCity(cityName) {
 }
 
 
-/**************** ENTER KEY ****************/
+//ENTER KEY 
 searchInput.addEventListener("keydown", async (e) => {
   if (e.key === "Enter") {
     const city = searchInput.value.trim();
@@ -127,7 +127,7 @@ searchInput.addEventListener("keydown", async (e) => {
 });
 
 
-/**************** DEFAULT CITIES ****************/
+/************ DEFAULT CITIES ***********/
 const defaultCities = ["London", "Paris", "New York", "Mumbai", "Tokyo"];
 
 defaultCities.forEach(async (city) => {
